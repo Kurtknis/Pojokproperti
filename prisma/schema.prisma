@@ -1,0 +1,123 @@
+// Real estate platform — PostgreSQL
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Country {
+  id    String   @id @default(cuid())
+  name  String
+  code  String   @unique
+  cities City[]
+}
+
+model City {
+  id         String    @id @default(cuid())
+  name       String
+  slug       String    @unique
+  countryId  String
+  country    Country   @relation(fields: [countryId], references: [id], onDelete: Cascade)
+  districts  District[]
+  properties Property[]
+}
+
+model District {
+  id        String    @id @default(cuid())
+  name      String
+  slug      String
+  cityId    String
+  city      City     @relation(fields: [cityId], references: [id], onDelete: Cascade)
+  properties Property[]
+
+  @@unique([cityId, slug])
+}
+
+model Agency {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String?
+  logo        String?
+  address     String?
+  phone       String?
+  email       String?
+  website     String?
+  agents      Agent[]
+}
+
+model Agent {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  role        String?
+  bio         String?
+  image       String?
+  phone       String?
+  email       String?
+  whatsapp    String?
+  officeAddress String?
+  rating      Float?
+  reviewCount Int       @default(0)
+  agencyId    String?
+  agency      Agency?   @relation(fields: [agencyId], references: [id], onDelete: SetNull)
+  properties  Property[]
+  specialties String[]  @default([])
+}
+
+model Property {
+  id            String    @id @default(cuid())
+  title         String
+  slug          String    @unique
+  description   String?
+  listingType   String    // "buy" | "rent"
+  propertyType  String    // house, apartment, villa, ruko, etc.
+  status        String    @default("active") // active, sold, rented, expired
+  price         Decimal   @db.Decimal(18, 0)
+  priceDisplay  String?   // e.g. "Rp 3.5 M" for display
+  bedrooms      Int       @default(0)
+  bathrooms     Int       @default(0)
+  landSize      Int?      // m²
+  buildingSize  Int?      // m²
+  address       String?
+  latitude      Float?
+  longitude     Float?
+  featured      Boolean   @default(false)
+  viewCount     Int       @default(0)
+  publishedAt   DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  cityId        String?
+  city          City?     @relation(fields: [cityId], references: [id], onDelete: SetNull)
+  districtId    String?
+  district      District? @relation(fields: [districtId], references: [id], onDelete: SetNull)
+  agentId       String?
+  agent         Agent?    @relation(fields: [agentId], references: [id], onDelete: SetNull)
+
+  images        PropertyImage[]
+  features      PropertyFeature[]
+
+  @@index([listingType, status, cityId, propertyType])
+  @@index([featured, status])
+}
+
+model PropertyImage {
+  id         String   @id @default(cuid())
+  url        String
+  alt        String?
+  sortOrder  Int      @default(0)
+  propertyId String
+  property   Property @relation(fields: [propertyId], references: [id], onDelete: Cascade)
+}
+
+model PropertyFeature {
+  id         String   @id @default(cuid())
+  key        String
+  value      String?
+  propertyId String
+  property   Property @relation(fields: [propertyId], references: [id], onDelete: Cascade)
+}
