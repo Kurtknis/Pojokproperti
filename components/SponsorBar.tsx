@@ -14,7 +14,7 @@ const partners = [
 export function SponsorBar() {
   return (
     <section
-      className="py-16 bg-[#0d1f1e] border-y border-[var(--color-border)]"
+      className="py-16 bg-[#E3F4FF] border-y border-[#B3D9F2]"
       aria-label="Partner and sponsor logos"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
@@ -22,7 +22,7 @@ export function SponsorBar() {
           {partners.map((partner) => (
             <div
               key={partner.name}
-              className="flex items-center justify-center rounded-xl p-6 min-w-[240px] min-h-[140px] bg-white/5 border border-white/10"
+              className="flex items-center justify-center rounded-xl p-6 min-w-[240px] min-h-[140px] bg-white/60 border border-[#B3D9F2]"
             >
               <Image
                 src={partner.src}

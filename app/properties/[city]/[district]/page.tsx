@@ -5,6 +5,14 @@ import { PropertyListingsClient } from '@/components/PropertyListingsClient';
 import { staticCities, staticDistricts } from '@/lib/data-static';
 import { SITE_NAME } from '@/lib/seo';
 
+export async function generateStaticParams() {
+  return staticCities.flatMap((city) =>
+    staticDistricts
+      .filter((district) => district.cityId === city.id)
+      .map((district) => ({ city: city.slug, district: district.slug }))
+  );
+}
+
 type Props = { params: Promise<{ city: string; district: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

@@ -1,4 +1,4 @@
-// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY\app\tentang\page.tsx
+// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY_MAIN\app\tentang\page.tsx
 import * as entry from '../../../../app/tentang/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

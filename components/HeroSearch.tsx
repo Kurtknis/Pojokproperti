@@ -49,7 +49,7 @@ export function HeroSearch() {
   return (
     <motion.form
       onSubmit={handleSearch}
-      className="w-full max-w-4xl mx-auto bg-[var(--color-bg-soft)]/95 backdrop-blur border border-[var(--color-border)] rounded-2xl p-4 sm:p-6 shadow-xl"
+      className="w-full max-w-4xl mx-auto bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl p-4 sm:p-6 shadow-xl"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.3, duration: 0.5 }}
@@ -79,7 +79,7 @@ export function HeroSearch() {
             id="hero-location"
             value={location}
             onChange={(e) => setLocation(e.target.value)}
-            className="w-full px-4 py-3 rounded-card bg-surface border border-[var(--color-border)] text-[var(--color-text)] focus:outline-none focus:ring-2 focus:ring-primary/50"
+            className="w-full px-4 py-3 rounded-card bg-white border border-[var(--color-border)] text-[var(--color-text)] focus:outline-none focus:ring-2 focus:ring-primary/50"
           >
             <option value="">Pilih lokasi</option>
             {locations.map((loc) => (
@@ -97,7 +97,7 @@ export function HeroSearch() {
             id="hero-type"
             value={propertyType}
             onChange={(e) => setPropertyType(e.target.value)}
-            className="w-full px-4 py-3 rounded-card bg-surface border border-[var(--color-border)] text-[var(--color-text)] focus:outline-none focus:ring-2 focus:ring-primary/50"
+            className="w-full px-4 py-3 rounded-card bg-white border border-[var(--color-border)] text-[var(--color-text)] focus:outline-none focus:ring-2 focus:ring-primary/50"
           >
             {propertyTypes.map(({ value, label }) => (
               <option key={value || 'all'} value={value}>
@@ -116,7 +116,7 @@ export function HeroSearch() {
             placeholder="0"
             value={minPrice}
             onChange={(e) => setMinPrice(e.target.value)}
-            className="w-full px-4 py-3 rounded-card bg-surface border border-[var(--color-border)] text-[var(--color-text)] placeholder-[var(--color-text-muted)] focus:outline-none focus:ring-2 focus:ring-primary/50"
+            className="w-full px-4 py-3 rounded-card bg-white border border-[var(--color-border)] text-[var(--color-text)] placeholder-[var(--color-text-muted)] focus:outline-none focus:ring-2 focus:ring-primary/50"
           />
         </div>
         <div>
@@ -129,7 +129,7 @@ export function HeroSearch() {
             placeholder="Tanpa batas"
             value={maxPrice}
             onChange={(e) => setMaxPrice(e.target.value)}
-            className="w-full px-4 py-3 rounded-card bg-surface border border-[var(--color-border)] text-[var(--color-text)] placeholder-[var(--color-text-muted)] focus:outline-none focus:ring-2 focus:ring-primary/50"
+            className="w-full px-4 py-3 rounded-card bg-white border border-[var(--color-border)] text-[var(--color-text)] placeholder-[var(--color-text-muted)] focus:outline-none focus:ring-2 focus:ring-primary/50"
           />
         </div>
       </div>

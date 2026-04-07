@@ -1,4 +1,4 @@
-// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY\app\layout.tsx
+// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY_MAIN\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

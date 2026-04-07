@@ -2,9 +2,13 @@ import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { getStaticAgentBySlug, getStaticPropertiesForCards, staticAgency } from '@/lib/data-static';
+import { getStaticAgentBySlug, getStaticPropertiesForCards, staticAgency, staticAgents } from '@/lib/data-static';
 import { PropertyCard } from '@/components/PropertyCard';
 import { SITE_NAME, SITE_URL } from '@/lib/seo';
+
+export async function generateStaticParams() {
+  return staticAgents.map((agent) => ({ slug: agent.slug }));
+}
 
 type Props = { params: Promise<{ slug: string }> };
 

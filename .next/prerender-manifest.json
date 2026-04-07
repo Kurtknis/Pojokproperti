@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "de46e2f18506415237471bf99a42340d",
-    "previewModeSigningKey": "412e071263ab5bf071709da430c84896a6aca8db8411ab102b00af25ce92c03b",
-    "previewModeEncryptionKey": "02a605a871574e1bd2aa9d1c837e117c54bf52637136d2cb1da250286552ec4c"
-  }
-}
+{"version":4,"routes":{"/buy/tangerang-selatan/rumah/rumah-modern-2-lantai-di-bsd-p1":{},"/buy/tangerang-selatan/rumah/cluster-exclusive-alam-sutera-p2":{},"/buy/tangerang-selatan/apartemen/apartemen-view-kota-di-the-breeze-p3":{},"/buy/tangerang-selatan/rumah/rumah-minimalis-siap-huni-p4":{},"/buy/tangerang/villa/villa-modern-di-lippo-karawaci-p5":{},"/buy/tangerang-selatan/ruko/ruko-strategis-jalan-utama-p6":{}},"dynamicRoutes":{"/[listingType]/[city]/[propertyType]/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/[listingType]/[city]/[propertyType]/[slug]","routeRegex":"^\\/([^/]+?)\\/([^/]+?)\\/([^/]+?)\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"faa0797542f1a4fc7d032da716cfe44b","previewModeSigningKey":"0ee995501a57460a8a7231cdde347262cf2c6b7ac1d1b5ef2de672b5c6c36e57","previewModeEncryptionKey":"85a962ad93f42ea53b883937e030f3ba36fa540edb97629433b4133005d26592"}}

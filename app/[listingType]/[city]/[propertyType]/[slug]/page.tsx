@@ -3,8 +3,20 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { PropertyDetailClient } from '@/components/PropertyDetailClient';
-import { getStaticPropertyById, getStaticPropertiesForCards, staticCities, staticDistricts, staticAgents } from '@/lib/data-static';
+import { getStaticPropertyById, getStaticPropertiesForCards, staticCities, staticDistricts, staticAgents, staticProperties } from '@/lib/data-static';
 import { SITE_NAME, SITE_URL, formatPrice } from '@/lib/seo';
+
+export async function generateStaticParams() {
+  return staticProperties.map((property) => {
+    const city = staticCities.find((c) => c.id === property.cityId);
+    return {
+      listingType: property.listingType,
+      city: city?.slug ?? 'unknown',
+      propertyType: property.propertyType,
+      slug: `${property.slug}-${property.id}`,
+    };
+  });
+}
 
 type Props = { params: Promise<{ listingType: string; city: string; propertyType: string; slug: string }> };
 

@@ -8,15 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: '#0a0f0e',
-        'bg-soft': '#111918',
-        surface: '#162220',
-        'surface-hover': '#1e2d2a',
-        primary: '#2dd4bf',
-        'primary-dim': '#14b8a6',
-        accent: '#fbbf24',
-        'accent-soft': '#fcd34d',
-        border: 'rgba(45, 212, 191, 0.15)',
+        bg: '#ffffff',
+        'bg-soft': '#f6efe3',
+        surface: '#ffffff',
+        'surface-hover': '#f3f8ff',
+        primary: '#2d8efc',
+        'primary-dim': '#1d6fd8',
+        accent: '#154f8f',
+        'accent-soft': '#d8effd',
+        border: 'rgba(21, 79, 143, 0.16)',
       },
       fontFamily: {
         heading: ['var(--font-heading)', 'Georgia', 'serif'],

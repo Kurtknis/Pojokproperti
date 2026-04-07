@@ -3,7 +3,9 @@ import path from 'path';
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(process.cwd()),
+
   images: {
+    unoptimized: true, // WAJIB buat static
     remotePatterns: [
       { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
       { protocol: 'https', hostname: '**.unsplash.com', pathname: '/**' },
@@ -11,6 +13,7 @@ const nextConfig: NextConfig = {
     ],
     formats: ['image/avif', 'image/webp'],
   },
+
   async headers() {
     return [
       {

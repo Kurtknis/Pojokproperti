@@ -5,17 +5,20 @@
 @tailwind utilities;
 
 :root {
-  --color-bg: #0a0f0e;
-  --color-bg-soft: #111918;
-  --color-surface: #162220;
-  --color-surface-hover: #1e2d2a;
-  --color-primary: #2dd4bf;
-  --color-primary-dim: #14b8a6;
-  --color-accent: #fbbf24;
-  --color-accent-soft: #fcd34d;
-  --color-text: #f0fdfa;
-  --color-text-muted: #94a3b8;
-  --color-border: rgba(45, 212, 191, 0.15);
+  /* Core palette (blue / sky / white / khaki / tan) */
+  --color-bg: #ffffff; /* white */
+  --color-bg-soft: #f6efe3; /* khaki-tan surface */
+  --color-navbar: #2d8efc; /* primary blue */
+  --color-surface: #ffffff;
+  --color-surface-hover: #f3f8ff; /* sky tint */
+  --color-primary: #2d8efc;
+  --color-primary-dim: #1d6fd8;
+  --color-accent: #154f8f;
+  --color-accent-soft: #d8effd; /* sky */
+  --color-text: #0f2233;
+  --color-text-muted: #4d6476;
+  --color-border: rgba(21, 79, 143, 0.16);
+  --color-on-primary: #ffffff;
   --font-heading: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
   --radius: 12px;
@@ -26,6 +29,15 @@
 @keyframes marquee {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
+}
+
+@keyframes backgroundFade {
+  0% {
+    background-position: 0% 0%, 100% 100%;
+  }
+  100% {
+    background-position: 10% 5%, 90% 95%;
+  }
 }
 
 * {
@@ -43,7 +55,7 @@ body {
   font-family: var(--font-body);
   background: var(--color-bg);
   color: var(--color-text);
-  line-height: 1.6;
+  line-height: 1.7;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -78,7 +90,7 @@ img {
   z-index: 9999;
   padding: 0.75rem 1.25rem;
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--color-on-primary);
   font-weight: 600;
   border-radius: var(--radius);
   transition: top 0.2s ease;

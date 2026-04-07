@@ -1,8 +1,10 @@
+export const dynamic = 'force-static';
+
 import { NextRequest, NextResponse } from 'next/server';
 import { getStaticPropertiesFiltered } from '@/lib/data-static';
 
 export async function GET(request: NextRequest) {
-  const { searchParams } = new URL(request.url);
+  const searchParams = request.nextUrl.searchParams;
   const location = searchParams.get('location') ?? undefined;
   const district = searchParams.get('district') ?? undefined;
   const type = searchParams.get('type') ?? undefined;

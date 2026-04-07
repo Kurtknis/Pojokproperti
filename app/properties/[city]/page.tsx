@@ -5,6 +5,10 @@ import { PropertyListingsClient } from '@/components/PropertyListingsClient';
 import { staticCities } from '@/lib/data-static';
 import { SITE_NAME } from '@/lib/seo';
 
+export async function generateStaticParams() {
+  return staticCities.map((city) => ({ city: city.slug }));
+}
+
 type Props = { params: Promise<{ city: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

@@ -1,4 +1,4 @@
-// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY\app\properti\page.tsx
+// File: C:\Users\rezap\OneDrive\Desktop\MK_ULTRA\WEB_AGENT_PROPERTY_MAIN\app\properti\page.tsx
 import * as entry from '../../../../app/properti/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
