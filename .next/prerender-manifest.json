@@ -1,1 +1,11 @@
-{"version":4,"routes":{"/buy/tangerang-selatan/rumah/rumah-modern-2-lantai-di-bsd-p1":{},"/buy/tangerang-selatan/rumah/cluster-exclusive-alam-sutera-p2":{},"/buy/tangerang-selatan/apartemen/apartemen-view-kota-di-the-breeze-p3":{},"/buy/tangerang-selatan/rumah/rumah-minimalis-siap-huni-p4":{},"/buy/tangerang/villa/villa-modern-di-lippo-karawaci-p5":{},"/buy/tangerang-selatan/ruko/ruko-strategis-jalan-utama-p6":{}},"dynamicRoutes":{"/[listingType]/[city]/[propertyType]/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/[listingType]/[city]/[propertyType]/[slug]","routeRegex":"^\\/([^/]+?)\\/([^/]+?)\\/([^/]+?)\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"faa0797542f1a4fc7d032da716cfe44b","previewModeSigningKey":"0ee995501a57460a8a7231cdde347262cf2c6b7ac1d1b5ef2de672b5c6c36e57","previewModeEncryptionKey":"85a962ad93f42ea53b883937e030f3ba36fa540edb97629433b4133005d26592"}}
+{
+  "version": 4,
+  "routes": {},
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "9562f5a9426b4917b1045fb8019b2ac6",
+    "previewModeSigningKey": "0228bd0980832ceedc7ab1da92561cfc163327eecaab54e2e8188209d285fc2e",
+    "previewModeEncryptionKey": "c2750b7c506c9a7979227505114593b5d5f7bcb2785ed49b3d4743704d2586fe"
+  }
+}

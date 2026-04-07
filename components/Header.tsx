@@ -31,17 +31,17 @@ export function Header() {
           className="flex items-center gap-3 text-bg hover:opacity-90 transition-opacity"
           aria-label="Pojokproperti - Beranda"
         >
-          <span className="relative flex-shrink-0 h-12 w-12 overflow-hidden rounded-full border border-white/20 bg-white/90 shadow-lg shadow-sky-400/20">
+          <span className="relative flex-shrink-0 h-16 w-16 overflow-hidden rounded-full border border-white/20 bg-white/90 shadow-lg shadow-sky-400/20">
             <Image
               src="/profile/logo/logoprofile.png"
               alt="Pojokproperti logo"
               fill
               className="object-contain"
-              sizes="48px"
+              sizes="64px"
               priority
             />
           </span>
-          <span className="font-heading font-semibold text-base md:text-lg text-bg tracking-tight">
+          <span className="font-heading font-semibold text-2xl md:text-4xl text-bg tracking-tight">
             Pojokproperti
           </span>
         </Link>

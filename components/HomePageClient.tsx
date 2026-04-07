@@ -138,13 +138,13 @@ export function HomePageClient({
               </motion.div>
 
               <motion.h1
-                className="font-heading font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-gray-900 leading-tight drop-shadow-sm"
+                className="font-heading font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-gray-900 leading-tight drop-shadow-sm"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1, duration: 0.6 }}
               >
                 Temukan{' '}
-                <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent italic">
                   Rumah Impian
                 </span>{' '}
                 Anda

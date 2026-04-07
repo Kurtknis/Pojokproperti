@@ -229,7 +229,7 @@ export default function PropertiesPage() {
             {/* Page Title dengan semantic markup */}
             <div className="space-y-2">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight">
-                Cari Properti <span className="text-violet-600">Tangerang Selatan</span>
+                Cari Properti <span className="text-black">Tangerang Selatan</span>
               </h1>
               <p className="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
                 Temukan rumah, apartemen, villa, dan ruko di area premium 
