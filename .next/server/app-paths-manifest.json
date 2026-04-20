@@ -1,6 +1,5 @@
 {
   "/page": "app/page.js",
   "/properti/page": "app/properti/page.js",
-  "/agents/page": "app/agents/page.js",
-  "/tentang/page": "app/tentang/page.js"
+  "/agents/page": "app/agents/page.js"
 }

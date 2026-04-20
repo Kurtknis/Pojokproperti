@@ -29,6 +29,7 @@ const PROPERTY_TYPES = [
   { value: 'apartemen', label: 'Apartemen' },
   { value: 'villa', label: 'Villa' },
   { value: 'ruko', label: 'Ruko' },
+  { value: 'tanah', label: 'Tanah' },
 ] as const;
 
 const BEDROOM_OPTIONS = [1, 2, 3, 4, 5] as const;

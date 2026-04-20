@@ -55,6 +55,7 @@ export function SearchBar() {
     if (query.trim()) {
       setOpen(false);
       router.push(`/properti?location=${encodeURIComponent(query.trim())}`);
+      
     }
   };
 

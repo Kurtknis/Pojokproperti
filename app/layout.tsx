@@ -43,7 +43,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" className={`${heading.variable} ${body.variable}`}>
-      <body className="min-h-screen flex flex-col font-body antialiased">
+      <body className="min-h-screen flex flex-col font-body antialiased" suppressHydrationWarning>
         <a href="#main" className="skip-link">
           Lewati ke konten
         </a>

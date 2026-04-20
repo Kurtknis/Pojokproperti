@@ -23,6 +23,7 @@ type PropertyCardData = {
   landSize?: number | null;
   buildingSize?: number | null;
   images: { url: string; alt?: string }[];
+  video?: string | null;
   agent?: { name: string; image?: string | null } | null;
   city?: { slug: string } | null;
   district?: { slug: string } | null;

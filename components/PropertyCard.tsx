@@ -18,6 +18,7 @@ type Property = {
   landSize?: number | null;
   buildingSize?: number | null;
   images: { url: string; alt?: string }[];
+  video?: string | null;
   agent?: { name: string; image?: string | null } | null;
   city?: { slug: string } | null;
   district?: { slug: string } | null;
@@ -63,6 +64,15 @@ export function PropertyCard({
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          ) : property.video ? (
+            <video
+              src={property.video}
+              muted
+              autoPlay
+              loop
+              playsInline
+              className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
           ) : (
             <div className="absolute inset-0 image-placeholder" />
